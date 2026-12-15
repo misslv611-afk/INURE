@@ -1,0 +1,27 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Python
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+
+# Local data and model artifacts
+backend/inure.sqlite3
+backend/storage/*
+!backend/storage/.gitkeep
+backend/models/*.pt
+backend/models/*metrics*.json
+ml/data/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

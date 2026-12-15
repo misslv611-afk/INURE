@@ -1,0 +1,21 @@
+INURE — START HERE (Windows)
+
+1. Extract the INURE folder.
+2. Open PowerShell terminal #1:
+   cd path\to\INURE\backend
+   py -3.12 -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   pip install -r requirements.txt
+   python -m uvicorn app.main:app --reload --port 8000
+3. Open PowerShell terminal #2:
+   cd path\to\INURE\frontend
+   npm install
+   npm run dev
+4. Open http://localhost:5173
+5. API documentation: http://localhost:8000/docs
+
+IMPORTANT:
+- Keep both terminals open while using the app.
+- No trained model weights are bundled. Until you train and install the correct checkpoint, the app will report model inference as unavailable rather than invent a result.
+- INURE is a research/education prototype, not a medical device or diagnostic system.
+- See README.md for model training, dataset preparation, limitations and tests.
